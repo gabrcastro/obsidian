@@ -4,6 +4,8 @@ Ligado a: [[Magia]] | [[Autoconhecimento]] | [[Prática e Regularidade]]
 
 ---
 
+![[Pasted image 20260821170204.png]]
+
 ## 1. Mentalismo
 
 Muita coisa começa na imaginação — no que penso antes de fazer.
