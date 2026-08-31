@@ -10,18 +10,49 @@
           {
             "id": "76c18445b8ec11dd",
             "type": "leaf",
+            "pinned": true,
             "state": {
-              "type": "markdown",
+              "type": "kanban",
               "state": {
-                "file": "My Vault/Ocultismo/Magia Prática/Fundamentos/Magia.md",
-                "mode": "source",
-                "source": false
+                "file": "My Vault/Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
               },
-              "icon": "lucide-file",
-              "title": "Magia"
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "Kanban"
+            }
+          },
+          {
+            "id": "82b015d15a7212bd",
+            "type": "leaf",
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "My Vault/Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "icon": "lucide-trello",
+              "title": "Kanban"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -185,17 +216,25 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-kanban:Create new board": false
     }
   },
-  "active": "76c18445b8ec11dd",
+  "active": "82b015d15a7212bd",
   "lastOpenFiles": [
-    "Ferramentas.md",
+    "My Vault/AUVP/AUVP Analítica.md",
+    "My Vault/Kanban.md",
+    "My Vault/AUVP",
+    "My Vault/Ocultismo/Visualização.md",
+    "My Vault/Ocultismo/Ferramentas.md",
+    "My Vault/Ocultismo/Magia Prática/Exercícios/Altar Físico.md",
+    "My Vault/Untitled.canvas",
+    "My Vault/Untitled.base",
+    "README.md",
+    "My Vault/Ocultismo/Magia Prática/Exercícios",
     "My Vault/Ocultismo/Magia Prática/Fundamentos/Magia.md",
     "My Vault/Ocultismo/Magia Prática/Fundamentos/6 passos importantes da magia.md",
-    "README.md",
     "My Vault/Pasted image 20260821170204.png",
-    "Visualização.md",
     "My Vault/Ocultismo/Magia Prática/Fundamentos/Respiração.md",
     "My Vault/Ocultismo/Magia Prática/Fundamentos/Aprofundamento.md",
     "My Vault/Ocultismo/Magia Prática/Fundamentos/Oráculos.md",
