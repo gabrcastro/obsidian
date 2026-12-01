@@ -8,51 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "76c18445b8ec11dd",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "My Vault/Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
-              },
-              "pinned": true,
-              "icon": "lucide-trello",
-              "title": "Kanban"
-            }
-          },
-          {
-            "id": "82b015d15a7212bd",
+            "id": "3fe90952bcadca0b",
             "type": "leaf",
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "My Vault/Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
+                "file": "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-trello",
-              "title": "Kanban"
+              "icon": "lucide-file",
+              "title": "Diário de Práticas Mágicas"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -130,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "My Vault/Ocultismo/Magia Prática/Fundamentos/7 Princípios Herméticos.md",
+                "file": "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -192,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "My Vault/Ocultismo/Magia Prática/Fundamentos/7 Princípios Herméticos.md",
+                "file": "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -201,12 +170,12 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 276.265625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -217,28 +186,36 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-kanban:Create new board": false
+      "obsidian-kanban:Create new board": false,
+      "ghostty-terminal:Open terminal": false,
+      "gnome-terminal-loader:Gnome Terminal": false,
+      "gnome-terminal-loader:main.py (Gnome Terminal)": false,
+      "terminal:Open terminal": false
     }
   },
-  "active": "82b015d15a7212bd",
+  "active": "7693b376c5174412",
   "lastOpenFiles": [
-    "My Vault/AUVP/AUVP Analítica.md",
-    "My Vault/Kanban.md",
-    "My Vault/AUVP",
-    "My Vault/Ocultismo/Visualização.md",
-    "My Vault/Ocultismo/Ferramentas.md",
+    "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
+    "main.py",
+    "README.md",
+    "Fundamentos.md",
+    "Notes/Ocultismo/Visualização.md",
+    "Notes/Ocultismo/Ferramentas.md",
     "My Vault/Ocultismo/Magia Prática/Exercícios/Altar Físico.md",
+    "Notes/Ocultismo/Magia Prática/Fundamentos/6 passos importantes da magia.md",
+    "Notes/Ocultismo/Magia Prática/Fundamentos/Respiração.md",
+    "Notes/Ocultismo/Magia Prática/Fundamentos/Autoconhecimento.md",
+    "Notes/Ocultismo/Magia Prática/Fundamentos/Magia.md",
+    "My Vault/Kanban.md",
+    "Notes/Golden Dawn",
+    "My Vault/AUVP/AUVP Analítica.md",
+    "My Vault/AUVP",
     "My Vault/Untitled.canvas",
     "My Vault/Untitled.base",
-    "README.md",
     "My Vault/Ocultismo/Magia Prática/Exercícios",
-    "My Vault/Ocultismo/Magia Prática/Fundamentos/Magia.md",
-    "My Vault/Ocultismo/Magia Prática/Fundamentos/6 passos importantes da magia.md",
     "My Vault/Pasted image 20260821170204.png",
-    "My Vault/Ocultismo/Magia Prática/Fundamentos/Respiração.md",
     "My Vault/Ocultismo/Magia Prática/Fundamentos/Aprofundamento.md",
-    "My Vault/Ocultismo/Magia Prática/Fundamentos/Oráculos.md",
-    "My Vault/Ocultismo/Magia Prática/Fundamentos/Autoconhecimento.md",
-    "My Vault/Ocultismo/Magia Prática/Fundamentos/7 Princípios Herméticos.md"
+    "Notes/Ocultismo/Magia Prática/Fundamentos/Oráculos.md",
+    "Notes/Ocultismo/Magia Prática/Fundamentos/7 Princípios Herméticos.md"
   ]
 }

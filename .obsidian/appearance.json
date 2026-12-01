@@ -1,3 +1,6 @@
 {
-  "cssTheme": "Tokyo Night"
+  "cssTheme": "Minimal",
+  "showRibbon": true,
+  "showViewHeader": true,
+  "nativeMenus": false
 }
