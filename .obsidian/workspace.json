@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -193,8 +193,9 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "7693b376c5174412",
+  "active": "3fe90952bcadca0b",
   "lastOpenFiles": [
+    "Notes/Golden Dawn/Diário de Práticas Mágicas 1.md",
     "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
     "main.py",
     "README.md",
