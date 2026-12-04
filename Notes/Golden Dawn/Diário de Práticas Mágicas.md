@@ -195,3 +195,21 @@ _Depois_ Estou notando progresso nas visualizações: as imagens estão se forma
 **Invocação do Augoeides e Meditação AHIH/Hong-Sau**
 
 _Durante_ Não consegui manter o foco como gostaria. A dor de cabeça e o nariz entupido me atrapalharam e acabaram deixando alguns pensamentos interferirem. Achei interessante que o tempo passou bem rápido: passou mais tempo do que eu imaginei. Meu corpo ficou mais lerdo e sonolento também.
+
+---
+
+# 03 de dezembro de 2026, quinta-feira
+
+22:40 às 23:11, Lua Minguante, noite tranquila com clima mais frio. Estou me sentindo bem..
+
+**RMP, RPM, Invocação do Augoeides e Meditação AHIH**
+
+_Antes_ Preparei o espaço como de costume: organizei o apartamento, acendi um incenso para purificar o ambiente e coloquei som de música xamanica para ajudar na concentração.
+
+_Durante_ Fiz o RMP super bem, visualizando bem e mantendo um foco, no final do ritual eu percebi meu corpo já entrando num estado de leveza. Iniciei o RPM e percebi que a música com chocalhos me ajudaram a entrar num estado mais profundo, também terminei bem leve e sonolento. Me sentei e fiz a invocação do Augoeides e iniciei a Meditação. Durante eu demorei bastante para me concentrar, diversos pensamentos ficavam vindo, mas tentava sempre puxar o foco para a respiração, até que percebi na visão algo escuro e comecei sentir a pressão entre os olhos, então eu comecei a me deixar levar e senti meu corpo leve, cada vez mais leve. Após alguns minutos eu voltei ao normal e abri os olhos.
+
+_Depois_ Estou me sentindo muito bem. Tranquilo, despreocupado. Devido a sensação de sonolencia e levensa, estou praticamente pronto pra dormir. 
+
+_Observação_ Percebi que mantendo o ritmo de práticas, eu não venho mais sentindo um cansaço como sentia nos primeiros dias. E venho me sentindo bem melhor.
+
+---
