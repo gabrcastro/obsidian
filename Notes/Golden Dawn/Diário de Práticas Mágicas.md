@@ -233,9 +233,22 @@ _Antes_ Preparei o espaço como de costume: organizei o apartamento, acendi um 
 
 _Durante_ Fiz o RMP super bem, visualizando bem e mantendo um foco, no final do ritual eu percebi meu corpo já entrando num estado de leveza. Iniciei o RPM e percebi que a música com chocalhos me ajudaram a entrar num estado mais profundo, também terminei bem leve e sonolento. Me sentei e fiz a invocação do Augoeides e iniciei a Meditação. Durante eu demorei bastante para me concentrar, diversos pensamentos ficavam vindo, mas tentava sempre puxar o foco para a respiração, até que percebi na visão algo escuro e comecei sentir a pressão entre os olhos, então eu comecei a me deixar levar e senti meu corpo leve, cada vez mais leve. Após alguns minutos eu voltei ao normal e abri os olhos.
 
-_Depois_ Estou me sentindo muito bem. Tranquilo, despreocupado. Devido a sensação de sonolencia e levensa, estou praticamente pronto pra dormir. 
+_Depois_ Estou me sentindo muito bem. Tranquilo, despreocupado. Devido a sensação de sonolencia e levensa, estou praticamente pronto pra dormir.
 
-_Observação_ Percebi que mantendo o ritmo de práticas, eu não venho mais sentindo um cansaço como sentia nos primeiros dias. E venho me sentindo bem melhor.
+---
+# 04 de dezembro de 2026, sexta-feira
+
+20:00 às 20:15, Lua Minguante, noite tranquila com clima mais frio. Estou me sentindo bem e confiante.
+
+**Ritual Menor do Pentagrama e Ritual do Pilar do Meio**
+
+_Antes_ Tomei um banho, seguindo a ideia de sempre, limpeza. Coloquei uma música xamanica, pois percebi que os chocalhos e som me ajudaram na concentração.
+
+_Durante_ Fiz um RMP muito bem, visualizando bem e me senti concentrado do inicio ao fim. Seguindo do RPM, já me sentindo calmo e durante meu corpo ficou bem leve e por ficar em pé com braços soltos, senti mãos adormecendo. Percebi também que quando comecei a vibrar o último nome divino, senti minhas pernas adormecendo e o corpo ainda mais solto. Terminei me sentindo bem e tranquilo..
+
+---
+# 05 de dezembro de 2026, sábado
+
 
 ---
 
