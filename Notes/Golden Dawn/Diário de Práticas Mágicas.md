@@ -163,7 +163,6 @@ _Antes_ Dando sequência às práticas do dia, acendi um incenso para ajudar na 
 _Durante_ Demorei alguns minutos para me concentrar, mas depois percebi novamente a mesma pressão entre os olhos, acima do nariz. Dessa vez senti por mais tempo e mantive o foco nela por mais tempo. Senti a pressão meio que se movimentando, não só entre os olhos mas acima do nariz, parecendo que distorcia meu nariz, e tentei controlá-la para que ficasse sempre entre os olhos. Depois de alguns minutos me distraí e tive dificuldade em voltar àquele ponto, então encerrei a meditação.
 
 ---
-
 # 29 de novembro de 2026, domingo
 
 15:40 às 15:53, Lua Gibosa Minguante Tarde chuvosa. Estou bem, mas gripado, com uma leve dor de cabeça e algumas coisas na cabeça.
@@ -177,7 +176,6 @@ _Depois_ Continuei me sentindo leve.
 _Reflexão_ Desde o primeiro dia sinto algumas coisas acontecendo na minha vida: me sinto mais alinhado com o que penso. Também tive algumas brigas, mas que me ajudaram a manter esse ritmo alinhado comigo mesmo. Consequentemente fico meio estressado, mas até agora parece ser algo alinhado com mudanças necessárias para eu me alinhar com quem sou. Continuo observando.
 
 ---
-
 # 30 de novembro de 2026, segunda-feira
 
 21:10 às 21:21, Lua Gibosa Minguante Noite tranquila, mas quente. Estou bem, apesar da gripe.
@@ -197,7 +195,6 @@ _Depois_ Estou notando progresso nas visualizações: as imagens estão se forma
 _Durante_ Não consegui manter o foco como gostaria. A dor de cabeça e o nariz entupido me atrapalharam e acabaram deixando alguns pensamentos interferirem. Achei interessante que o tempo passou bem rápido: passou mais tempo do que eu imaginei. Meu corpo ficou mais lerdo e sonolento também.
 
 ---
-
 # 01 de dezembro de 2026, terça-feira
 
 20:02 às 20:16, Lua Minguante, noite tranquilo. Estou bem, apesar da gripe, meio cansado e preocupado.
@@ -211,7 +208,6 @@ _Durante_ Assim que iniciei o RMP percebi meu corpo bem calmo e uma facilidade e
 _Depois_ Estou notando progresso nas visualizações e a sensação de calmo após está ficando cada vez mais presente. As imagens estão se formando com mais facilidade. E hoje, mesmo sonolento, após os rituais tomei a iniciativa de descer para estudar no escritório. Senti uma leve motivação para isso.
 
 ---
-
 # 02 de dezembro de 2026, quarta-feira
 
 21:25 às 21:39, Lua Minguante, noite tranquila. Hoje estou bem.
@@ -225,3 +221,21 @@ _Durante_ O Ritual Menor do Pentagrama foi tranquilo de fazer, como venho observ
 _Depois_ Venho notando progresso nas visualizações.
 
 _Observação_ Hoje alguns colegas de ordem comentaram sobre parecer que desde o inicio das práticas algumas coisas começaram a acontecer como parecer que estamos adentrando numa escuridão e não comentei nada no grupo, mas sinto o mesmo. Desde que comecei com as práticas diárias, venho percebendo mais alinhamento de mim mesmo, mesmo com um sono absurdo como se eu estivesse gastando minhas energias nos rituais, também teve algumas discussões que me ajudaram a manter quem sou, dizer não. Olhar mais pra quem sou e enxergar desde o lado bom e lado ruim de mim mesmo. 
+
+---
+# 03 de dezembro de 2026, quinta-feira
+
+22:40 às 23:11, Lua Minguante, noite tranquila com clima mais frio. Estou me sentindo bem..
+
+**RMP, RPM, Invocação do Augoeides e Meditação AHIH**
+
+_Antes_ Preparei o espaço como de costume: organizei o apartamento, acendi um incenso para purificar o ambiente e coloquei som de música xamanica para ajudar na concentração.
+
+_Durante_ Fiz o RMP super bem, visualizando bem e mantendo um foco, no final do ritual eu percebi meu corpo já entrando num estado de leveza. Iniciei o RPM e percebi que a música com chocalhos me ajudaram a entrar num estado mais profundo, também terminei bem leve e sonolento. Me sentei e fiz a invocação do Augoeides e iniciei a Meditação. Durante eu demorei bastante para me concentrar, diversos pensamentos ficavam vindo, mas tentava sempre puxar o foco para a respiração, até que percebi na visão algo escuro e comecei sentir a pressão entre os olhos, então eu comecei a me deixar levar e senti meu corpo leve, cada vez mais leve. Após alguns minutos eu voltei ao normal e abri os olhos.
+
+_Depois_ Estou me sentindo muito bem. Tranquilo, despreocupado. Devido a sensação de sonolencia e levensa, estou praticamente pronto pra dormir. 
+
+_Observação_ Percebi que mantendo o ritmo de práticas, eu não venho mais sentindo um cansaço como sentia nos primeiros dias. E venho me sentindo bem melhor.
+
+---
+

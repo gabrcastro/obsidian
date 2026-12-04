@@ -185,17 +185,27 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
+<<<<<<< HEAD
       "bases:Create new base": false,
       "obsidian-kanban:Create new board": false
+=======
+      "bases:Create new base": false
+>>>>>>> b5e7abd7c4491b8bf7a5b5711f5af006fa7a6593
     }
   },
   "active": "3fe90952bcadca0b",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "Notes/YouTube/Quem foi Aleister Crowley.md",
     "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
     "Notes/YouTube/Ordens Iniciáticas.md",
     "Notes/YouTube/Quem foi Aleister Crowley",
     "Notes/YouTube",
+=======
+    "Notes/YouTube/Ordens Iniciáticas.md",
+    "Notes/YouTube/Quem foi Aleister Crowley.md",
+    "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
+>>>>>>> b5e7abd7c4491b8bf7a5b5711f5af006fa7a6593
     "Notes/Golden Dawn/Diário de Práticas Mágicas 1.md",
     "main.py",
     "README.md",
