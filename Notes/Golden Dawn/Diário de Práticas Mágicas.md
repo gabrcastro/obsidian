@@ -195,3 +195,33 @@ _Depois_ Estou notando progresso nas visualizações: as imagens estão se forma
 **Invocação do Augoeides e Meditação AHIH/Hong-Sau**
 
 _Durante_ Não consegui manter o foco como gostaria. A dor de cabeça e o nariz entupido me atrapalharam e acabaram deixando alguns pensamentos interferirem. Achei interessante que o tempo passou bem rápido: passou mais tempo do que eu imaginei. Meu corpo ficou mais lerdo e sonolento também.
+
+---
+
+# 01 de dezembro de 2026, terça-feira
+
+20:02 às 20:16, Lua Minguante, noite tranquilo. Estou bem, apesar da gripe, meio cansado e preocupado.
+
+**Ritual Menor do Pentagrama e Ritual do Pilar do Meio**
+
+_Antes_ Preparei o espaço, mas não como de costume, apenas deixei limpo e segui direto para os rituais.
+
+_Durante_ Assim que iniciei o RMP percebi meu corpo bem calmo e uma facilidade em visualizar eu me expandindo e ficando gigante sobre o planeta, a sensação foi como se eu tivesse sido puxado para o alto. No Pilar do Meio, assim que comecei a vibrar EHEIEH, ouvi um barulho de sinos, não consegui dizer se foi na rua, mas escutei, novaente durante a circulação da energia em volta do corpo, o balanço passou a acompanhar a visualização. Terminei o ritual com o corpo muito leve e sonolento.
+
+_Depois_ Estou notando progresso nas visualizações e a sensação de calmo após está ficando cada vez mais presente. As imagens estão se formando com mais facilidade. E hoje, mesmo sonolento, após os rituais tomei a iniciativa de descer para estudar no escritório. Senti uma leve motivação para isso.
+
+---
+
+# 02 de dezembro de 2026, quarta-feira
+
+21:25 às 21:39, Lua Minguante, noite tranquila. Hoje estou bem.
+
+**Ritual Menor do Pentagrama e Ritual do Pilar do Meio**
+
+_Antes_ Preparei o espaço, acendi um incenso e coloquei um som para me ajudar a concentrar.
+
+_Durante_ O Ritual Menor do Pentagrama foi tranquilo de fazer, como venho observando estou com maior facilidade de concentração e visualização. Segui para o Ritual do Pilar do Meio que também senti facilidade e como sempre meu corpo bem tranquilo, parecendo sonolento. Durante as vibrações dos nomes no RPM, eu senti meu dedo indicador meio dormente e até tremendo. Meus braços estavam soltos, ao lado do corpo enquanto estava em pé. Finalizei tranquilo e me sentindo bem.
+
+_Depois_ Venho notando progresso nas visualizações.
+
+_Observação_ Hoje alguns colegas de ordem comentaram sobre parecer que desde o inicio das práticas algumas coisas começaram a acontecer como parecer que estamos adentrando numa escuridão e não comentei nada no grupo, mas sinto o mesmo. Desde que comecei com as práticas diárias, venho percebendo mais alinhamento de mim mesmo, mesmo com um sono absurdo como se eu estivesse gastando minhas energias nos rituais, também teve algumas discussões que me ajudaram a manter quem sou, dizer não. Olhar mais pra quem sou e enxergar desde o lado bom e lado ruim de mim mesmo. 

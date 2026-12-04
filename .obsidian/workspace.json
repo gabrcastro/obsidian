@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -186,17 +186,17 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-kanban:Create new board": false,
-      "ghostty-terminal:Open terminal": false,
-      "gnome-terminal-loader:Gnome Terminal": false,
-      "gnome-terminal-loader:main.py (Gnome Terminal)": false,
-      "terminal:Open terminal": false
+      "obsidian-kanban:Create new board": false
     }
   },
   "active": "3fe90952bcadca0b",
   "lastOpenFiles": [
-    "Notes/Golden Dawn/Diário de Práticas Mágicas 1.md",
+    "Notes/YouTube/Quem foi Aleister Crowley.md",
     "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
+    "Notes/YouTube/Ordens Iniciáticas.md",
+    "Notes/YouTube/Quem foi Aleister Crowley",
+    "Notes/YouTube",
+    "Notes/Golden Dawn/Diário de Práticas Mágicas 1.md",
     "main.py",
     "README.md",
     "Fundamentos.md",
