@@ -249,6 +249,11 @@ _Durante_ Fiz um RMP muito bem, visualizando bem e me senti concentrado do inic
 ---
 # 05 de dezembro de 2026, sábado
 
+23:40 às 23:55, Lua Minguante, noite tranquila com clima mais frio. Estou bem, mas com dor de cabeça.
+
+_Antes_ Não fiz a limpeza como de costume, pois estava trabalhando em alguns projetos pessoais e vi que já estava quase dando 00h. Apenas limpei o chão e deixei o restante limpo. Coloquei algum som para me ajudar na concentração.
+
+_Durante_ Fiz ambos muito bem, focado. Visualizando bem. Percebi que durante eu não senti a dor de cabeça tão intensa como estava. Segui realizando e duranteo RPM eu ouvi estálos, na geladeira é comum e nos móveis de madeira, mas não estála com frequencia e durante o ritual na vibração de alguns nomes eu percebi os estálos em alguns pontos que dificilemente estálam. Segui com o ritual normalmente, finalizei bem tranquilo e me sentindo leve.
 
 ---
 
