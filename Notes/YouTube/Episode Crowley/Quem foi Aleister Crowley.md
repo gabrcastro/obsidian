@@ -1,3 +1,16 @@
+
+---
+Links dos audios que baixei
+
+Music by <a href="https://pixabay.com/users/leberch-42823964/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=609123">Nikita Kondrashev</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=609123">Pixabay</a>
+Certificado está aqui como .txt
+
+Music by <a href="https://pixabay.com/users/atlasaudio-54514918/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=512255">AtlasAudio</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=512255">Pixabay</a>
+Certificado está aqui como .txt
+
+Music by <a href="https://pixabay.com/users/soumages-49985424/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=579122">images and sound creator</a> from <a href="https://pixabay.com/music//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=579122">Pixabay</a>
+
+---
 # Roteiro — Quem foi Aleister Crowley? (Saber Oculto #1)
 
 Dec 1, 2026 · @Gabriel Castro
