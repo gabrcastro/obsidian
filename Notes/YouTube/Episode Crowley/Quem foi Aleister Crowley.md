@@ -11,6 +11,10 @@ Certificado está aqui como .txt
 Music by <a href="https://pixabay.com/users/soumages-49985424/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=579122">images and sound creator</a> from <a href="https://pixabay.com/music//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=579122">Pixabay</a>
 
 ---
+https://picryl.com/search?q=aleister%20crowley%20the%20beast
+https://commons.wikimedia.org/w/index.php?search=Aleister+Crowley%2C+Golden+Dawn.jpg&title=Special%3AMediaSearch&type=page
+https://web.archive.org/web/20260000000000*/aleister%20crowley
+---
 # Roteiro — Quem foi Aleister Crowley? (Saber Oculto #1)
 
 Dec 1, 2026 · @Gabriel Castro
