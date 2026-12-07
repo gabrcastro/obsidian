@@ -251,9 +251,21 @@ _Durante_ Fiz um RMP muito bem, visualizando bem e me senti concentrado do inic
 
 23:40 às 23:55, Lua Minguante, noite tranquila com clima mais frio. Estou bem, mas com dor de cabeça.
 
+**Ritual Menor do Pentagrama e Ritual do Pilar do Meio**
+
 _Antes_ Não fiz a limpeza como de costume, pois estava trabalhando em alguns projetos pessoais e vi que já estava quase dando 00h. Apenas limpei o chão e deixei o restante limpo. Coloquei algum som para me ajudar na concentração.
 
 _Durante_ Fiz ambos muito bem, focado. Visualizando bem. Percebi que durante eu não senti a dor de cabeça tão intensa como estava. Segui realizando e duranteo RPM eu ouvi estálos, na geladeira é comum e nos móveis de madeira, mas não estála com frequencia e durante o ritual na vibração de alguns nomes eu percebi os estálos em alguns pontos que dificilemente estálam. Segui com o ritual normalmente, finalizei bem tranquilo e me sentindo leve.
 
 ---
+# 06 de dezembro de 2026, domingo
 
+19:45 às 20:08, Lua Minguante, noite tranquila com clima mais frio e chovendo. Estou bem  motivado.
+
+**Ritual Menor do Pentagrama e Ritual do Pilar do Meio**
+
+_Antes_ Fiz a limpeza como de costume, acendi incenso e coloquei uma música xamanica, pois venho percebendo que me ajuda na concetração em meio ao barulho da cidade.
+
+_Durante_ Iniciei com o RMP, venho percebendo melhorias nas visualizações e percebi um foco maior hoje durante o ritual. Percebi o ambiente mais tranquilo a minha volta. Iniciei o RPM, que como sempre vai deixando meu corpo leve e na circulação de energia eu sinto meu corpo acompanhando a energia no circulo. No final do ritual eu me lembrei da data de aniversário da minha mãe que é dia 08 e despertei rapidamente. Me senti bem tranquilo após o ritual. E venho percebendo que manter o ambiente limpo para fazer está ajudando no propósito.
+
+---
