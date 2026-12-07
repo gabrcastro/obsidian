@@ -163,7 +163,6 @@ _Antes_ Dando sequência às práticas do dia, acendi um incenso para ajudar na 
 _Durante_ Demorei alguns minutos para me concentrar, mas depois percebi novamente a mesma pressão entre os olhos, acima do nariz. Dessa vez senti por mais tempo e mantive o foco nela por mais tempo. Senti a pressão meio que se movimentando, não só entre os olhos mas acima do nariz, parecendo que distorcia meu nariz, e tentei controlá-la para que ficasse sempre entre os olhos. Depois de alguns minutos me distraí e tive dificuldade em voltar àquele ponto, então encerrei a meditação.
 
 ---
-
 # 29 de novembro de 2026, domingo
 
 15:40 às 15:53, Lua Gibosa Minguante Tarde chuvosa. Estou bem, mas gripado, com uma leve dor de cabeça e algumas coisas na cabeça.
@@ -177,7 +176,6 @@ _Depois_ Continuei me sentindo leve.
 _Reflexão_ Desde o primeiro dia sinto algumas coisas acontecendo na minha vida: me sinto mais alinhado com o que penso. Também tive algumas brigas, mas que me ajudaram a manter esse ritmo alinhado comigo mesmo. Consequentemente fico meio estressado, mas até agora parece ser algo alinhado com mudanças necessárias para eu me alinhar com quem sou. Continuo observando.
 
 ---
-
 # 30 de novembro de 2026, segunda-feira
 
 21:10 às 21:21, Lua Gibosa Minguante Noite tranquila, mas quente. Estou bem, apesar da gripe.
@@ -197,7 +195,34 @@ _Depois_ Estou notando progresso nas visualizações: as imagens estão se forma
 _Durante_ Não consegui manter o foco como gostaria. A dor de cabeça e o nariz entupido me atrapalharam e acabaram deixando alguns pensamentos interferirem. Achei interessante que o tempo passou bem rápido: passou mais tempo do que eu imaginei. Meu corpo ficou mais lerdo e sonolento também.
 
 ---
+# 01 de dezembro de 2026, terça-feira
 
+20:02 às 20:16, Lua Minguante, noite tranquilo. Estou bem, apesar da gripe, meio cansado e preocupado.
+
+**Ritual Menor do Pentagrama e Ritual do Pilar do Meio**
+
+_Antes_ Preparei o espaço, mas não como de costume, apenas deixei limpo e segui direto para os rituais.
+
+_Durante_ Assim que iniciei o RMP percebi meu corpo bem calmo e uma facilidade em visualizar eu me expandindo e ficando gigante sobre o planeta, a sensação foi como se eu tivesse sido puxado para o alto. No Pilar do Meio, assim que comecei a vibrar EHEIEH, ouvi um barulho de sinos, não consegui dizer se foi na rua, mas escutei, novaente durante a circulação da energia em volta do corpo, o balanço passou a acompanhar a visualização. Terminei o ritual com o corpo muito leve e sonolento.
+
+_Depois_ Estou notando progresso nas visualizações e a sensação de calmo após está ficando cada vez mais presente. As imagens estão se formando com mais facilidade. E hoje, mesmo sonolento, após os rituais tomei a iniciativa de descer para estudar no escritório. Senti uma leve motivação para isso.
+
+---
+# 02 de dezembro de 2026, quarta-feira
+
+21:25 às 21:39, Lua Minguante, noite tranquila. Hoje estou bem.
+
+**Ritual Menor do Pentagrama e Ritual do Pilar do Meio**
+
+_Antes_ Preparei o espaço, acendi um incenso e coloquei um som para me ajudar a concentrar.
+
+_Durante_ O Ritual Menor do Pentagrama foi tranquilo de fazer, como venho observando estou com maior facilidade de concentração e visualização. Segui para o Ritual do Pilar do Meio que também senti facilidade e como sempre meu corpo bem tranquilo, parecendo sonolento. Durante as vibrações dos nomes no RPM, eu senti meu dedo indicador meio dormente e até tremendo. Meus braços estavam soltos, ao lado do corpo enquanto estava em pé. Finalizei tranquilo e me sentindo bem.
+
+_Depois_ Venho notando progresso nas visualizações.
+
+_Observação_ Hoje alguns colegas de ordem comentaram sobre parecer que desde o inicio das práticas algumas coisas começaram a acontecer como parecer que estamos adentrando numa escuridão e não comentei nada no grupo, mas sinto o mesmo. Desde que comecei com as práticas diárias, venho percebendo mais alinhamento de mim mesmo, mesmo com um sono absurdo como se eu estivesse gastando minhas energias nos rituais, também teve algumas discussões que me ajudaram a manter quem sou, dizer não. Olhar mais pra quem sou e enxergar desde o lado bom e lado ruim de mim mesmo. 
+
+---
 # 03 de dezembro de 2026, quinta-feira
 
 22:40 às 23:11, Lua Minguante, noite tranquila com clima mais frio. Estou me sentindo bem..
@@ -208,8 +233,27 @@ _Antes_ Preparei o espaço como de costume: organizei o apartamento, acendi um 
 
 _Durante_ Fiz o RMP super bem, visualizando bem e mantendo um foco, no final do ritual eu percebi meu corpo já entrando num estado de leveza. Iniciei o RPM e percebi que a música com chocalhos me ajudaram a entrar num estado mais profundo, também terminei bem leve e sonolento. Me sentei e fiz a invocação do Augoeides e iniciei a Meditação. Durante eu demorei bastante para me concentrar, diversos pensamentos ficavam vindo, mas tentava sempre puxar o foco para a respiração, até que percebi na visão algo escuro e comecei sentir a pressão entre os olhos, então eu comecei a me deixar levar e senti meu corpo leve, cada vez mais leve. Após alguns minutos eu voltei ao normal e abri os olhos.
 
-_Depois_ Estou me sentindo muito bem. Tranquilo, despreocupado. Devido a sensação de sonolencia e levensa, estou praticamente pronto pra dormir. 
-
-_Observação_ Percebi que mantendo o ritmo de práticas, eu não venho mais sentindo um cansaço como sentia nos primeiros dias. E venho me sentindo bem melhor.
+_Depois_ Estou me sentindo muito bem. Tranquilo, despreocupado. Devido a sensação de sonolencia e levensa, estou praticamente pronto pra dormir.
 
 ---
+# 04 de dezembro de 2026, sexta-feira
+
+20:00 às 20:15, Lua Minguante, noite tranquila com clima mais frio. Estou me sentindo bem e confiante.
+
+**Ritual Menor do Pentagrama e Ritual do Pilar do Meio**
+
+_Antes_ Tomei um banho, seguindo a ideia de sempre, limpeza. Coloquei uma música xamanica, pois percebi que os chocalhos e som me ajudaram na concentração.
+
+_Durante_ Fiz um RMP muito bem, visualizando bem e me senti concentrado do inicio ao fim. Seguindo do RPM, já me sentindo calmo e durante meu corpo ficou bem leve e por ficar em pé com braços soltos, senti mãos adormecendo. Percebi também que quando comecei a vibrar o último nome divino, senti minhas pernas adormecendo e o corpo ainda mais solto. Terminei me sentindo bem e tranquilo..
+
+---
+# 05 de dezembro de 2026, sábado
+
+23:40 às 23:55, Lua Minguante, noite tranquila com clima mais frio. Estou bem, mas com dor de cabeça.
+
+_Antes_ Não fiz a limpeza como de costume, pois estava trabalhando em alguns projetos pessoais e vi que já estava quase dando 00h. Apenas limpei o chão e deixei o restante limpo. Coloquei algum som para me ajudar na concentração.
+
+_Durante_ Fiz ambos muito bem, focado. Visualizando bem. Percebi que durante eu não senti a dor de cabeça tão intensa como estava. Segui realizando e duranteo RPM eu ouvi estálos, na geladeira é comum e nos móveis de madeira, mas não estála com frequencia e durante o ritual na vibração de alguns nomes eu percebi os estálos em alguns pontos que dificilemente estálam. Segui com o ritual normalmente, finalizei bem tranquilo e me sentindo leve.
+
+---
+
