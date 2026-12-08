@@ -1,3 +1,9 @@
+# Registros de Prática Operacional Adaptados (Template Liber E)
+
+> **Nota de Organização:** Este arquivo contém todas as entradas do seu *Diário de Práticas Mágicas* reformatadas de acordo com o template de rigor científico do *Liber E vel Exercitiorum*. As lacunas não registradas originalmente foram sinalizadas como `[Não registrado no dia]` para preservar a fidelidade histórica sem inventar dados retroativamente.
+
+---
+
 # [AAAA-MM-DD] – Registros de Prática Operacional
 
 ## 1. Metadados e Condições Ambientais

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
-                "mode": "source",
+                "file": "Notes/Golden Dawn/Template Diário Mágico.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Diário de Práticas Mágicas"
+              "title": "Template Diário Mágico"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
+                "file": "Notes/Golden Dawn/Template Diário Mágico.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,39 +185,48 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-kanban:Create new board": false
+      "bases:Create new base": false
     }
   },
-  "active": "7693b376c5174412",
+  "active": "f8d1a95c371a2a5e",
   "lastOpenFiles": [
+    "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
+    "Notes/Golden Dawn/diario_magico_adaptado.md",
+    "Notes/Golden Dawn/template-diario-magico.md",
+    "Notes/Golden Dawn/Template Diário Mágico.md",
+    "Notes/Golden Dawn/Magic Diary/November.md",
+    "Notes/Golden Dawn/Magic Diary/December.md",
+    "Notes/Golden Dawn/Magic Diary/December/07.md",
+    "Notes/Golden Dawn/Magic Diary/December/06.md",
+    "Notes/Golden Dawn/Magic Diary/December/01.md",
+    "Notes/Golden Dawn/Magic Diary/November/30.md",
+    "Notes/Golden Dawn/Magic Diary/November/29.md",
+    "Notes/Golden Dawn/Magic Diary/November/28.md",
+    "Notes/Golden Dawn/Magic Diary/November/27.md",
+    "Notes/Golden Dawn/Magic Diary/November/26.md",
+    "Notes/Golden Dawn/Magic Diary/November/25.md",
+    "Notes/Golden Dawn/Magic Diary/November/24.md",
+    "Notes/Golden Dawn/Magic Diary/November/23.md",
+    "Notes/Golden Dawn/Magic Diary/November/22.md",
+    "Notes/Golden Dawn/Magic Diary/November/21.md",
+    "Notes/Golden Dawn/Magic Diary/November/20.md",
+    "Notes/Golden Dawn/Magic Diary/December/02.md",
+    "Notes/Golden Dawn/Magic Diary/December/03.md",
+    "Notes/Golden Dawn/Magic Diary/December/04.md",
+    "Notes/Golden Dawn/Magic Diary/December/05.md",
+    "Notes/Golden Dawn/Magic Diary/November",
+    "Notes/Golden Dawn/Magic Diary/December",
+    "Notes/Golden Dawn/Magic Diary",
     "Notes/YouTube/Episode Crowley/Quem foi Aleister Crowley.md",
     "Notes/YouTube/O que é Ocultismo.md",
     "Notes/YouTube/Episode Crowley/horror-scene-most-fear-horror-609123-license.txt",
     "Notes/YouTube/Episode Crowley",
-    "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
-    "Notes/YouTube/Ordens Iniciáticas.md",
-    "Notes/Golden Dawn/Diário de Práticas Mágicas 1.md",
     "main.py",
-    "README.md",
-    "Fundamentos.md",
-    "Notes/Ocultismo/Visualização.md",
-    "Notes/Ocultismo/Ferramentas.md",
-    "My Vault/Ocultismo/Magia Prática/Exercícios/Altar Físico.md",
-    "Notes/Ocultismo/Magia Prática/Fundamentos/6 passos importantes da magia.md",
-    "Notes/Ocultismo/Magia Prática/Fundamentos/Respiração.md",
-    "Notes/Ocultismo/Magia Prática/Fundamentos/Autoconhecimento.md",
-    "Notes/Ocultismo/Magia Prática/Fundamentos/Magia.md",
-    "My Vault/Kanban.md",
     "Notes/Golden Dawn",
-    "My Vault/AUVP/AUVP Analítica.md",
     "My Vault/AUVP",
     "My Vault/Untitled.canvas",
     "My Vault/Untitled.base",
     "My Vault/Ocultismo/Magia Prática/Exercícios",
-    "My Vault/Pasted image 20260821170204.png",
-    "My Vault/Ocultismo/Magia Prática/Fundamentos/Aprofundamento.md",
-    "Notes/Ocultismo/Magia Prática/Fundamentos/Oráculos.md",
-    "Notes/Ocultismo/Magia Prática/Fundamentos/7 Princípios Herméticos.md"
+    "My Vault/Pasted image 20260821170204.png"
   ]
 }
