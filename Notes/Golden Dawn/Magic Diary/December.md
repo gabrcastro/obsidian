@@ -417,9 +417,9 @@
 ## 1. Metadados e Condições Ambientais
 
 * **Data e Dia:** 2026-12-08 | Terça-Feira
-* ***Sessão 1 (Rituais):** 22:30 às 22:49 (19 min)
-* ***Sessão 2 (Invocação e Meditação):** 23:15 às 23:30 (15 min) 
-* ***Duração Total do Dia:** 44 min
+* **Sessão 1 (Rituais):** 22:30 às 22:49 (19 min)
+* **Sessão 2 (Invocação e Meditação):** 23:16 às 23:33 (17 min) 
+* **Duração Total do Dia:** 36 min
 * **Local:** Apartamento
 * **Condições Astrológicas:** Lua Nova
 * **Condições Climáticas:** Noite tranquila, clima quente
@@ -444,7 +444,7 @@
 ### Prática 1: Ritual Menor do Pentagrama (RMP)
 
 * **Objetivo Pré-definido:** Limpar o ambiente
-* **Duração Específica:** Não registrado | **Postura:** Em pé
+* **Duração Específica:** ~6 min | **Postura:** Em pé
 * **Relato Operacional Factual (Fatos & Sensações):**
   - **Execução:** Nível de foco elevado; percepção de tranquilidade após o rito e mais foco.
   - **Sensações Físicas:** Nenhum.
@@ -454,7 +454,7 @@
 ### Prática 2: Ritual do Pilar do Meio (RPM)
 
 * **Objetivo Pré-definido:**  Me aproximar do superior
-* **Duração Específica:** Não registrado | **Postura:** Em pé
+* **Duração Específica:** ~13 min | **Postura:** Em pé
 * **Relato Operacional Factual (Fatos & Sensações):**
   - **Execução:** Demorei mais tempo vibrando os nomes, inicialmente porque senti necessidade posteriormente foi intuição me pedindo para vibrar mais vezes cada nome. Mãos pareciam nem estar no corpo, pareciam invisíveis e na circulação de energia eu sentia arrepiar na esquerda para direita.
   - **Sensações Físicas:** Sensação de leveza corporal e dor nas costas.
@@ -465,19 +465,19 @@
 ---
 ### Prática 1: Invocação do Augoeides 
 * **Objetivo Pré-definido:** Recitação focado na sintonia com o Sagrado Anjo Guardião. 
-* **Duração Específica:** ~3 min | **Postura:** Sentado no chão com pernas cruzadas.
+* **Duração Específica:** ~4 min | **Postura:** Sentado no chão com pernas cruzadas.
 * **Relato Operacional Factual (Fatos & Sensações):**
   - **Execução:** Leitura atenta e focada da invocação, seguida de breve silêncio interior.
-  - **Sensações Físicas:** Tonalidade de voz firme, sensação de presença e calma.
-* **Avaliação do Resultado:** Satisfatório.
+  - **Sensações Físicas:** Tonalidade de voz firme, sensação calma.
+* **Avaliação do Resultado:** Bom, pode melhorar.
 
 ### Prática 2: Meditação AHIH 
-* **Objetivo Pré-definido:** Manter o foco na respiração e no Nome Divino AHIH por 10 minutos sem dispersão.
-* **Duração Específica:** 10 min | **Postura:** Sentado no chão com pernas cruzadas.
+* **Objetivo Pré-definido:** Manter o foco na respiração e no Nome Divino AHIH.
+* **Duração Específica:** 13 min | **Postura:** Sentado no chão com pernas cruzadas.
 * **Relato Operacional Factual (Fatos & Sensações):**
   - **Execução:** Sincronização do mantra AHIH com a respiração.
-  - **Sensações Físicas:** Sensação de pressão leve entre os olhos surgindo.
-  - **Mental / Visualização:** Poucos pensamentos intrusos; facilidade de retorno ao foco.
+  - **Sensações Físicas:** Sensação de pressão leve entre os olhos surgindo já no fim, menos pressão que dias anteriores. Mãos ficando leve. Uma leve tontura durante a respiração, respiração acelerou também.
+  - **Mental / Visualização:** Pensamentos intrusos, mas rapidamente voltava o foco.
 * **Avaliação do Resultado:** Satisfatório.
 
 ---
@@ -485,10 +485,14 @@
 
 * Novamente a fumaça do incenso ficou numa coluna reta, sem movimento, apenas no topo, o que indica ambiente sem interferência.
 * Mãos dormentes possívelmente pelo tempo em pé sem movimento.
+* Tontura talvez pela respiração acelerada, mas não entendi porque começou uma pressão nos olhos e a respiração acelerou.
+* Pressão entre os olhos ainda não conseguir uma explicação a não ser por trazer a consciência para esse ponto.
+* Por estar parado com mãos em receptividade elas cansaram e por isso a sensação de mãos leves.
 
 ## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
 
 * Sensação pós-ritual de tranquilidade e renovação.
+* Sensão pós invocação e meditação junto com a tranquilidade dos rituais é de renovado e presença. Parece que estou com foco em todo o ambiente a minha volta.
 
 ---
 
