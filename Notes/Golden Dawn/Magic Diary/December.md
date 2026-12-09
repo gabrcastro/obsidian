@@ -404,8 +404,88 @@
 ---
 ## 5. Interpretações e Hipóteses (Subjetivo)
 
-* Novamente a fumaça do incenso ficou numa colua reta, sem movimento, apenas no topo, o que indica ambiente sem interferência.
+* Novamente a fumaça do incenso ficou numa coluna reta, sem movimento, apenas no topo, o que indica ambiente sem interferência.
 * Barulhos de estálos na TV e móveis durante ambos os rituais, está ficando comum.
+  
+## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
+
+* Sensação pós-ritual de tranquilidade e renovação.
+
+---
+# [2026-12-08]
+
+## 1. Metadados e Condições Ambientais
+
+* **Data e Dia:** 2026-12-08 | Terça-Feira
+* ***Sessão 1 (Rituais):** 22:30 às 22:49 (19 min)
+* ***Sessão 2 (Invocação e Meditação):** 23:15 às 23:30 (15 min) 
+* ***Duração Total do Dia:** 44 min
+* **Local:** Apartamento
+* **Condições Astrológicas:** Lua Nova
+* **Condições Climáticas:** Noite tranquila, clima quente
+
+## 2. Condições Iniciais do Praticante
+
+* **Sono / Descanso:** Leve sono
+* **Alimentação:** Hot dog, refrigerante, café
+* **Estado Físico / Saúde:** Disposição, mas com dor de cabeça
+* **Estado Emocional / Mental:** Motivado
+
+## 3. Aparato e Recursos Auxiliares
+
+* **Vestimentas:** Shorts e camisa de academia, roupa leve
+* **Instrumentos / Apoios:** Incenso aceso e portas e janelas fechadas e uma melodia oriental para abafar ruídos
+
+---
+## 4. Práticas e Rituais
+
+### Sessão 1
+---
+### Prática 1: Ritual Menor do Pentagrama (RMP)
+
+* **Objetivo Pré-definido:** Limpar o ambiente
+* **Duração Específica:** Não registrado | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Nível de foco elevado; percepção de tranquilidade após o rito e mais foco.
+  - **Sensações Físicas:** Nenhum.
+  - **Mental / Visualização:** Progresso na concentração mesmo com barulhos externos e visualização cada vez mais fácil.
+* **Avaliação do Resultado:** Bom, espero melhorar
+
+### Prática 2: Ritual do Pilar do Meio (RPM)
+
+* **Objetivo Pré-definido:**  Me aproximar do superior
+* **Duração Específica:** Não registrado | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Demorei mais tempo vibrando os nomes, inicialmente porque senti necessidade posteriormente foi intuição me pedindo para vibrar mais vezes cada nome. Mãos pareciam nem estar no corpo, pareciam invisíveis e na circulação de energia eu sentia arrepiar na esquerda para direita.
+  - **Sensações Físicas:** Sensação de leveza corporal e dor nas costas.
+  - **Mental / Visualização:** Progresso marcante na visualização e sensações.
+* **Avaliação del Resultado:** Satisfatório.
+
+### Sessão 2 
+---
+### Prática 1: Invocação do Augoeides 
+* **Objetivo Pré-definido:** Recitação focado na sintonia com o Sagrado Anjo Guardião. 
+* **Duração Específica:** ~3 min | **Postura:** Sentado no chão com pernas cruzadas.
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Leitura atenta e focada da invocação, seguida de breve silêncio interior.
+  - **Sensações Físicas:** Tonalidade de voz firme, sensação de presença e calma.
+* **Avaliação do Resultado:** Satisfatório.
+
+### Prática 2: Meditação AHIH 
+* **Objetivo Pré-definido:** Manter o foco na respiração e no Nome Divino AHIH por 10 minutos sem dispersão.
+* **Duração Específica:** 10 min | **Postura:** Sentado no chão com pernas cruzadas.
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Sincronização do mantra AHIH com a respiração.
+  - **Sensações Físicas:** Sensação de pressão leve entre os olhos surgindo.
+  - **Mental / Visualização:** Poucos pensamentos intrusos; facilidade de retorno ao foco.
+* **Avaliação do Resultado:** Satisfatório.
+
+---
+## 5. Interpretações e Hipóteses (Subjetivo)
+
+* Novamente a fumaça do incenso ficou numa coluna reta, sem movimento, apenas no topo, o que indica ambiente sem interferência.
+* Mãos dormentes possívelmente pelo tempo em pé sem movimento.
+
 ## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
 
 * Sensação pós-ritual de tranquilidade e renovação.
