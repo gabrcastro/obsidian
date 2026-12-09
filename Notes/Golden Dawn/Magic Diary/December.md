@@ -495,4 +495,50 @@
 * Sensão pós invocação e meditação junto com a tranquilidade dos rituais é de renovado e presença. Parece que estou com foco em todo o ambiente a minha volta.
 
 ---
+# [2026-12-09]
 
+## 1. Metadados e Condições Ambientais
+
+* **Data e Dia:** 2026-12-09 | Quarta-Feira
+* **Sessão 1 (RBMP):** 16:33 às 16:39 (6 min)
+* **Duração Total do Dia:** ~6 min
+* **Local:** Apartamento
+* **Condições Astrológicas:** Lua Nova
+* **Condições Climáticas:** Dia tranquilo, nublado.
+
+## 2. Condições Iniciais do Praticante
+
+* **Sono / Descanso:** Descansado
+* **Alimentação:** Almoço saudável, feijoada.
+* **Estado Físico / Saúde:** Disposição e animado.
+* **Estado Emocional / Mental:** Motivado
+
+## 3. Aparato e Recursos Auxiliares
+
+* **Vestimentas:** Apenas calça, descalço e sem camisa
+* **Instrumentos / Apoios:** Melodia para me ajudar com as distrações.
+
+---
+## 4. Práticas e Rituais
+
+### Sessão 1
+---
+### Prática 1: Ritual Menor do Pentagrama (RMP)
+
+* **Objetivo Pré-definido:** Limpar o ambiente e me purificar
+* **Duração Específica:** ~6 min | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Bastante focado e me senti leve.
+  - **Sensações Físicas:** Nenhum
+  - **Mental / Visualização:** Progresso na concentração mesmo com barulhos externos e visualização cada vez mais fácil.
+* **Avaliação do Resultado:** Satisfatório
+
+---
+## 5. Interpretações e Hipóteses (Subjetivo)
+
+* Durante o dia eu me sinto mais disposto e por não ser próximo do horário de dormir, não sinto sono, mas me sinto bem leve.
+
+## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
+
+* 
+---
