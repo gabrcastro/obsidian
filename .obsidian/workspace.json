@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Golden Dawn/Template Diário Mágico.md",
-                "mode": "preview",
+                "file": "Notes/Golden Dawn/Magic Diary/December.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Template Diário Mágico"
+              "title": "December"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/Golden Dawn/Template Diário Mágico.md",
+                "file": "Notes/Golden Dawn/Magic Diary/December.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,14 +188,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "f8d1a95c371a2a5e",
+  "active": "3fe90952bcadca0b",
   "lastOpenFiles": [
+    "README.md",
+    "Notes/Golden Dawn/Magic Diary/December.md",
+    "Notes/Golden Dawn/Template Diário Mágico.md",
     "Notes/Golden Dawn/Diário de Práticas Mágicas.md",
     "Notes/Golden Dawn/diario_magico_adaptado.md",
     "Notes/Golden Dawn/template-diario-magico.md",
-    "Notes/Golden Dawn/Template Diário Mágico.md",
     "Notes/Golden Dawn/Magic Diary/November.md",
-    "Notes/Golden Dawn/Magic Diary/December.md",
     "Notes/Golden Dawn/Magic Diary/December/07.md",
     "Notes/Golden Dawn/Magic Diary/December/06.md",
     "Notes/Golden Dawn/Magic Diary/December/01.md",
@@ -218,7 +219,6 @@
     "Notes/Golden Dawn/Magic Diary/December",
     "Notes/Golden Dawn/Magic Diary",
     "Notes/YouTube/Episode Crowley/Quem foi Aleister Crowley.md",
-    "Notes/YouTube/O que é Ocultismo.md",
     "Notes/YouTube/Episode Crowley/horror-scene-most-fear-horror-609123-license.txt",
     "Notes/YouTube/Episode Crowley",
     "main.py",

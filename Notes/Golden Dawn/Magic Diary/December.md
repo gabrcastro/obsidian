@@ -542,3 +542,48 @@
 
 * 
 ---
+# [2026-12-10]
+
+## 1. Metadados e Condições Ambientais
+
+* **Data e Dia:** 2026-12-10 | Quinta-Feira
+* **Sessão 1 (RBMP):** 21:15 às 21:21 (6 min)
+* **Duração Total do Dia:** ~6 min
+* **Local:** Apartamento
+* **Condições Astrológicas:** Lua Crescente
+* **Condições Climáticas:** Dia tranquilo, nublado.
+
+## 2. Condições Iniciais do Praticante
+
+* **Sono / Descanso:** Leve sono
+* **Alimentação:** Panetone, hot-dog, café com leite.
+* **Estado Físico / Saúde:** Bem.
+* **Estado Emocional / Mental:** Levemente triste
+
+## 3. Aparato e Recursos Auxiliares
+
+* **Vestimentas:** Calça moletom e camisa fina de cadamia
+* **Instrumentos / Apoios:** Incenso
+
+---
+## 4. Práticas e Rituais
+
+### Sessão 1
+---
+### Prática 1: Ritual Menor do Pentagrama (RMP)
+
+* **Objetivo Pré-definido:** Limpar o ambiente e me purificar
+* **Duração Específica:** ~6 min | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Focado, mesmo cansado me senti focado e leve
+  - **Sensações Físicas:** Nenhum
+  - **Mental / Visualização:** Visualizei os arcanjos bem próximo, anteriormente ficavam distantes.
+* **Avaliação do Resultado:** Satisfatório
+
+---
+## 5. Interpretações e Hipóteses (Subjetivo)
+
+* Nenhuma
+## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
+
+* Nenhuma
