@@ -587,3 +587,61 @@
 ## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
 
 * Nenhuma
+
+---
+# [2026-12-11]
+
+## 1. Metadados e Condições Ambientais
+
+* **Data e Dia:** 2026-12-10 | Quinta-Feira
+* **Sessão 1 (RBMP e RPM):** 20:43 às 20:56 (13 min)
+* **Duração Total do Dia:** 13 min
+* **Local:** Apartamento
+* **Condições Astrológicas:** Lua Crescente
+* **Condições Climáticas:** Dia tranquilo, chovendo.
+
+## 2. Condições Iniciais do Praticante
+
+* **Sono / Descanso:** Disposto
+* **Alimentação:** Feijoada leve, panetone, churrasco.
+* **Estado Físico / Saúde:** Bem
+* **Estado Emocional / Mental:** Bem
+
+## 3. Aparato e Recursos Auxiliares
+
+* **Vestimentas:** Calça moletom
+* **Instrumentos / Apoios:** Nenhum
+
+---
+## 4. Práticas e Rituais
+
+### Sessão 1
+---
+### Prática 1: Ritual Menor do Pentagrama (RMP)
+
+* **Objetivo Pré-definido:** Trazer proteção e mais clareza
+* **Duração Específica:** ~5 min | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Bastante focado, dessa vez não precisei de apoio para a concentração
+  - **Sensações Físicas:** Nenhum
+  - **Mental / Visualização:** Visualizei os arcanjos na minha frente, mas não vejo rostos, apenas seres de pé com vestimentas coloridas.
+* **Avaliação do Resultado:** Satisfatório
+
+### Prática 2: Ritual do Pilar do Meio (RPM)
+
+* **Objetivo Pré-definido:** Conexão com o Eu Superior
+* **Duração Específica:** ~8 min | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Não estive muito focado, mas foi tranquilo.
+  - **Sensações Físicas:** Dor nas costas e mãos dormentes
+  - **Mental / Visualização:** Ainda tenho dificuldad de visualizar as esferas, mas mantive o ritmo
+* **Avaliação do Resultado:** Satisfatório
+
+---
+## 5. Interpretações e Hipóteses (Subjetivo)
+
+* Continuo achando que a dor nas costas é devido ao tempo em pé, fazendo logo depois do RPM. Vou fazer em periodos separados depois para analisar.
+* Braços dormentes pode ser por muito tempo solto, mas está mais comum.
+## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
+
+* Hoje foi um dia tranquilo e venho percebendo uma melhora minha em relação comigo mesmo. De alguma forma mais próximo de mim mesmo.
