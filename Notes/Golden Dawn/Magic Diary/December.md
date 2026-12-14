@@ -593,7 +593,7 @@
 
 ## 1. Metadados e Condições Ambientais
 
-* **Data e Dia:** 2026-12-10 | Quinta-Feira
+* **Data e Dia:** 2026-12-11 | Sexta-Feira
 * **Sessão 1 (RBMP e RPM):** 20:43 às 20:56 (13 min)
 * **Duração Total do Dia:** 13 min
 * **Local:** Apartamento
@@ -645,3 +645,59 @@
 ## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
 
 * Hoje foi um dia tranquilo e venho percebendo uma melhora minha em relação comigo mesmo. De alguma forma mais próximo de mim mesmo.
+---
+# [2026-12-13]
+
+## 1. Metadados e Condições Ambientais
+
+* **Data e Dia:** 2026-12-13 | Domingo
+* **Sessão 1 (RBMP e RPM):** 03:13 às 03:36 (23 min)
+* **Local:** Apartamento
+* **Condições Astrológicas:** Lua Nova
+* **Condições Climáticas:** Confortável, nublado.
+
+## 2. Condições Iniciais do Praticante
+
+* **Sono / Descanso:** Disposto
+* **Alimentação:** Sem registro
+* **Estado Físico / Saúde:** Bem, mas cansado
+* **Estado Emocional / Mental:** Bem
+
+## 3. Aparato e Recursos Auxiliares
+
+* **Vestimentas:** Short e camisa de academia
+* **Instrumentos / Apoios:** Incenso
+
+---
+## 4. Práticas e Rituais
+
+### Sessão 1
+---
+### Prática 1: Ritual Menor do Pentagrama (RMP)
+
+* **Objetivo Pré-definido:** Trazer proteção e mais clareza
+* **Duração Específica:** ~6 min | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Bastante focado, apenas meio cansado
+  - **Sensações Físicas:** Nenhuma
+  - **Mental / Visualização:** Visualizei os arcanjos na minha frente, mas não vejo rostos, apenas seres de pé com vestimentas coloridas.
+* **Avaliação do Resultado:** Satisfatório
+
+### Prática 2: Ritual do Pilar do Meio (RPM)
+
+* **Objetivo Pré-definido:** Conexão com o Eu Superior
+* **Duração Específica:** ~15 min | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Focado nas visualizações e uma intuição para repetir os nomes mais vezes, senti meus braços dormentes logo no inicio e corpo leve.
+  - **Sensações Físicas:** Mãos dormentes
+  - **Mental / Visualização:** Ainda tenho dificuldad de visualizar as esferas, mas mantive o ritmo
+* **Avaliação do Resultado:** Satisfatório
+
+---
+## 5. Interpretações e Hipóteses (Subjetivo)
+
+* Não senti dor nas costas dessa vez, e fiquei mais tempo em pé.
+* Braços dormentes pode ser por muito tempo solto, mas está mais comum e hoje começou logo no inicio do ritual.
+## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
+
+* No sábado eu passei o dia na Mystic Fair, camihando, provavelmente por isso fiquei bastante cansado. Também tinha muito incenso, pessoas fazendo limpezas, minha cabeça doeu, cheguei e já dormi, acordei na madrugada e decidi fazer os rituais.
