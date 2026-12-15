@@ -701,3 +701,60 @@
 ## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
 
 * No sábado eu passei o dia na Mystic Fair, camihando, provavelmente por isso fiquei bastante cansado. Também tinha muito incenso, pessoas fazendo limpezas, minha cabeça doeu, cheguei e já dormi, acordei na madrugada e decidi fazer os rituais.
+
+---
+# [2026-12-14]
+
+## 1. Metadados e Condições Ambientais
+
+* **Data e Dia:** 2026-12-14 | Segunda-feira
+* **Sessão 1 (RBMP e RPM):** 06:46 às 07:05 (19 min)
+* **Local:** Apartamento
+* **Condições Astrológicas:** Lua Crescente
+* **Condições Climáticas:** Confortável, calor.
+
+## 2. Condições Iniciais do Praticante
+
+* **Sono / Descanso:** Disposto
+* **Alimentação:** Sem registro
+* **Estado Físico / Saúde:** Bem
+* **Estado Emocional / Mental:** Bem
+
+## 3. Aparato e Recursos Auxiliares
+
+* **Vestimentas:** Calça e camisa
+* **Instrumentos / Apoios:** Incenso
+
+---
+## 4. Práticas e Rituais
+
+### Sessão 1
+---
+### Prática 1: Ritual Menor do Pentagrama (RMP)
+
+* **Objetivo Pré-definido:** Limpeza de ambiente
+* **Duração Específica:** ~6 min | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Foi uma boa execução, um bom foco na visualização e concentração
+  - **Sensações Físicas:** Nenhuma
+  - **Mental / Visualização:** Visualizei os arcanjos na minha frente, mas novamente não vejo rostos.
+* **Avaliação do Resultado:** Satisfatório
+
+### Prática 2: Ritual do Pilar do Meio (RPM)
+
+* **Objetivo Pré-definido:** Conexão com o Eu Superior
+* **Duração Específica:** ~13 min | **Postura:** Em pé
+* **Relato Operacional Factual (Fatos & Sensações):**
+  - **Execução:** Durante a execução continuei o foco como no RMP, concentrado e percebi meus braços dormentes logo no inicio e corpo leve.
+  - **Sensações Físicas:** Mãos dormentes
+  - **Mental / Visualização:** Percebo uma melhora maior em visualizar as esferas, mas ainda tenho dificuldades em visualiza-las
+* **Avaliação do Resultado:** Satisfatório
+
+---
+## 5. Interpretações e Hipóteses (Subjetivo)
+
+* Não senti dor nas costas dessa vez, percebi que a disposição e o fato de ter descansado a noite, contribuem.
+
+## 6. Registro Biográfico e Notas Diárias (Fora da Operação)
+
+* O dia foi bem tranquilo e produtivo. Não fiquei cansado e nem com sono. Foi um dia bem tranquilo.
